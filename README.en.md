@@ -2,7 +2,7 @@
 
 See the [project integration guide (Korean)](https://github.com/lead788/apick-subagent/blob/main/docs/project-integration.md) for reusable project instructions and operating-system-specific API key setup.
 
-The installation package for the `apick-agent` product on [apick.app](https://apick.app/subagent). Delegate inventory, extraction, summarization and comparison from Codex or Claude Code.
+The installation package for the `apick-agent` product on [apick.app](https://apick.app/subagent). Delegate large reads from Codex or Claude Code to save main-model tokens: outline, locate, answer, triage, scan, changes, extraction, summarization, comparison and inventory. If a task needs 5 or more files or 30 KB of reading, delegate first and read only the cited lines.
 
 Requires Node.js 22.17 or later:
 
